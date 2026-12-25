@@ -1,1 +1,28 @@
-Hello the day after learning.
+Date 25/12/2026
+---------------
+
+- Building backend 
+-- It act like API that will store data. It will store users data and other data.
+
+- Building frontend
+-- Frontend is the user facing components, to interact with API.
+
+-- First create an virtual environment to install various python packages.
+using command - python -m venv env
+
+-- After creating virtual environment activate virtual environment.
+using command env/Scripts/activate.bat in powershell ( activate.ps1)
+
+-- Now installing all the dependency for the project.
+Create Requirements.txt file add all the dependency and install all the packages.
+using command pip install -r Requirements.txt
+
+---------------------------------------- Main Setup --------------------------------------
+
+-- Create django backend ( Date 25/12/2026 time: 11:00 PM )
+
+c = django-admin startproject backend
+c = cd backend
+
+-- Now create an app in the backend
+c = python manage.py startapp api 
